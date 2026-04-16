@@ -1,0 +1,98 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.env/
+.venv/
+ENV/
+env/
+
+# Conda
+.conda/
+conda-meta/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# =========================
+# Data Science / ML
+# =========================
+data/
+datasets/
+models/
+artifacts/
+outputs/
+checkpoints/
+mlruns/
+wandb/
+logs/
+*.log
+
+# Large files
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets.json
+credentials.json
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# VS Code / IDEs
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Node (si usas Astro u otras tools)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+coverage/
+.cache/
+.next/
+.out/
+dist/
+
+# =========================
+# Misc
+# =========================
+tmp/
+temp/
+*.tmp
